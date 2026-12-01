@@ -14,4 +14,4 @@ Información legal y de privacidad de SimplyPassManager.
 
 ## Contacto / Contact
 
-[CORREO DE SOPORTE]
+[simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)
