@@ -1,9 +1,549 @@
-# Política de privacidad de SimplyPassManager
+Política de privacidad de SimplyPassManager
 
-**Estado:** Documento en preparación.
+Última actualización: 29 de noviembre de 2026
 
-Esta página contendrá la política de privacidad de SimplyPassManager antes de su publicación en Google Play.
+1. Responsable
 
-## Contacto
+SimplyPassManager es una aplicación desarrollada y distribuida por:
 
-Correo electrónico: [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)
+Responsable: Manuel Portela Jelusich
+ Nombre del desarrollador: SimplyPassManager
+ País: España
+ Correo electrónico: simplypassmanager@outlook.com
+ Sitio web: Información legal y de privacidad de SimplyPassManager
+
+En adelante, el responsable podrá denominarse «el desarrollador».
+
+2. Alcance de esta política
+
+Esta Política de privacidad explica cómo SimplyPassManager accede, utiliza, almacena y protege la información cuando la persona usuaria instala o utiliza la aplicación.
+
+SimplyPassManager es un gestor de credenciales para Android. Su función principal consiste en permitir que la persona usuaria almacene y organice información de acceso dentro de una bóveda cifrada que permanece bajo su control.
+
+Según el dispositivo, la versión de Android y las funciones activadas, SimplyPassManager puede gestionar:
+
+nombres de usuario;
+contraseñas y PIN;
+direcciones web y dominios;
+asociaciones con aplicaciones Android;
+notas y otros campos añadidos por la persona usuaria;
+categorías y favoritos;
+secretos y configuración de códigos TOTP;
+passkeys y sus metadatos asociados;
+configuraciones de seguridad;
+copias cifradas de la bóveda;
+información necesaria para importar, exportar, restaurar o sincronizar la bóveda.
+
+Esta política se aplica a la aplicación SimplyPassManager y a la información tratada directamente por el desarrollador. Los servicios externos que la persona usuaria decida conectar están sujetos también a sus propias políticas.
+
+3. Principios generales
+
+SimplyPassManager está diseñado conforme a los siguientes principios:
+
+almacenamiento local de la bóveda;
+cifrado de la información sensible;
+minimización del acceso a datos;
+uso opcional de servicios externos;
+control de la persona usuaria sobre las funciones conectadas;
+ausencia de publicidad comportamental;
+ausencia de venta de datos personales;
+ausencia de cuentas propias de SimplyPassManager;
+transparencia sobre las conexiones realizadas a servicios externos.
+
+El desarrollador no dispone de un servidor propio que reciba o almacene el contenido de la bóveda.
+
+El desarrollador no puede acceder a las contraseñas, secretos TOTP, passkeys, notas u otros datos guardados dentro de la bóveda de la persona usuaria.
+
+4. Información almacenada localmente
+
+La bóveda y las preferencias necesarias para el funcionamiento de SimplyPassManager se almacenan en el dispositivo.
+
+La información guardada puede incluir:
+
+credenciales introducidas por la persona usuaria;
+nombres de usuario;
+contraseñas;
+direcciones web;
+identificadores de aplicaciones;
+notas;
+categorías;
+favoritos;
+secretos TOTP;
+passkeys y metadatos relacionados;
+preferencias de seguridad;
+estado y configuración de sincronización;
+información de copias de seguridad;
+ajustes de autorrelleno;
+ajustes del proveedor de credenciales;
+idioma y preferencias de funcionamiento.
+
+Estos datos se utilizan exclusivamente para proporcionar las funciones solicitadas por la persona usuaria.
+
+La información local permanece en el dispositivo salvo cuando la persona usuaria decide expresamente exportarla, copiarla, compartirla, utilizarla para completar un formulario, comprobarla mediante un servicio externo o sincronizar una copia cifrada.
+
+5. Contraseña maestra y cifrado
+
+La contraseña maestra se utiliza para proteger el acceso a la bóveda y derivar los elementos criptográficos necesarios para cifrar o descifrar su contenido.
+
+SimplyPassManager no almacena la contraseña maestra en texto legible ni dispone de un sistema de recuperación que permita al desarrollador conocerla, mostrársela a la persona usuaria o reconstruirla si se pierde u olvida.
+
+La aplicación utiliza mecanismos criptográficos para proteger la bóveda, las copias y determinada información de autenticación. La auditoría técnica actual identifica, entre otros mecanismos, derivación de claves mediante PBKDF2 y cifrado autenticado mediante AES-GCM.
+
+1.txt
+
+La pérdida de la contraseña maestra puede impedir permanentemente el acceso a la bóveda y a las copias cifradas protegidas con ella.
+
+La persona usuaria es responsable de:
+
+conservar la contraseña maestra;
+no compartirla;
+mantener copias cifradas actualizadas;
+comprobar periódicamente que las copias pueden localizarse y restaurarse;
+conservar los medios alternativos de recuperación proporcionados por los servicios externos.
+6. Autenticación biométrica
+
+Cuando la persona usuaria activa el desbloqueo biométrico, SimplyPassManager utiliza los mecanismos de autenticación proporcionados por Android y por el hardware del dispositivo.
+
+SimplyPassManager no recibe ni almacena:
+
+imágenes de huellas dactilares;
+imágenes faciales;
+plantillas biométricas;
+datos biométricos originales.
+
+Android comunica a la aplicación el resultado del proceso de autenticación. El material criptográfico utilizado para facilitar el desbloqueo se protege mediante los mecanismos de seguridad y almacenamiento de claves del sistema operativo.
+
+La disponibilidad y seguridad de esta función dependen del dispositivo, de Android y del método de bloqueo configurado.
+
+7. Autorrelleno
+
+SimplyPassManager puede funcionar como servicio de autorrelleno de Android.
+
+Para ofrecer credenciales relevantes, la aplicación puede recibir y analizar información contextual facilitada por Android, como:
+
+identificadores y tipos de campos;
+dominio o dirección del sitio web;
+identificador del paquete de la aplicación solicitante;
+estructura del formulario;
+indicaciones sobre usuario, contraseña u otros campos compatibles.
+
+Esta información se utiliza para identificar entradas compatibles y mostrar sugerencias de autorrelleno.
+
+SimplyPassManager no utiliza la información contextual del autorrelleno para publicidad, elaboración de perfiles comerciales ni seguimiento entre aplicaciones.
+
+La persona usuaria debe comprobar el dominio, la aplicación y la entrada seleccionada antes de autorizar un autorrelleno. La coincidencia entre una entrada y una aplicación o sitio web no constituye una garantía sobre la legitimidad o seguridad del servicio de destino.
+
+8. Passkeys y proveedor de credenciales
+
+SimplyPassManager puede actuar como proveedor de credenciales de Android para crear, guardar, consultar y utilizar passkeys en servicios compatibles.
+
+Durante estas operaciones, la aplicación puede procesar:
+
+identificador del servicio solicitante;
+dominio o identificador de la parte de confianza;
+identificador de usuario facilitado por el servicio;
+identificador de la credencial;
+clave pública;
+material criptográfico privado protegido;
+nombre o etiqueta asociados;
+metadatos necesarios para localizar y utilizar la passkey.
+
+La clave privada correspondiente a una passkey se conserva protegida dentro de la bóveda o mediante los mecanismos definidos por la aplicación y el sistema operativo. No se envía al desarrollador.
+
+Al utilizar una passkey, el servicio de destino recibe la respuesta criptográfica necesaria para verificar la autenticación. El servicio externo conserva la clave pública y los datos de cuenta conforme a su propia política.
+
+Eliminar una passkey de SimplyPassManager no implica necesariamente que el servicio externo elimine automáticamente el registro asociado. La revocación completa puede requerir eliminarla también desde la configuración de seguridad del servicio correspondiente.
+
+9. Códigos TOTP
+
+SimplyPassManager puede almacenar secretos TOTP y generar códigos temporales de verificación.
+
+La configuración TOTP puede introducirse manualmente o mediante códigos QR compatibles con el formato otpauth.
+
+El secreto TOTP se guarda dentro de la bóveda cifrada. La generación del código se realiza en el dispositivo utilizando el secreto almacenado y la hora correspondiente.
+
+El desarrollador no recibe:
+
+el secreto TOTP;
+los códigos temporales generados;
+los códigos de recuperación;
+información sobre las cuentas en las que se utilizan.
+
+La persona usuaria debe conservar los códigos de recuperación proporcionados por cada servicio. La pérdida de la bóveda, de la contraseña maestra o del secreto TOTP puede impedir el acceso a la cuenta protegida.
+
+10. Cámara y lectura de códigos QR
+
+SimplyPassManager puede solicitar acceso a la cámara cuando la persona usuaria inicia una función que requiere escanear un código QR, por ejemplo, para importar una configuración TOTP compatible.
+
+Las imágenes captadas para reconocer el código se procesan con la finalidad de interpretar su contenido. SimplyPassManager no las utiliza para publicidad ni para reconocimiento de identidad.
+
+La aplicación no necesita conservar una fotografía del código QR una vez interpretado, salvo que una función futura lo indique expresamente y solicite la autorización correspondiente.
+
+El acceso a la cámara puede denegarse o revocarse desde los ajustes de Android. Si se deniega, las funciones de escaneo no estarán disponibles, pero la persona usuaria podrá seguir utilizando las funciones que no dependan de la cámara.
+
+11. Portapapeles
+
+Cuando la persona usuaria copia un nombre de usuario, contraseña, código TOTP u otra información, SimplyPassManager coloca temporalmente ese contenido en el portapapeles de Android.
+
+La aplicación puede intentar limpiar el contenido copiado después del periodo configurado o previsto por la función. La auditoría técnica confirma la existencia de una función de limpieza programada del portapapeles.
+
+1.txt
+
+No obstante, el comportamiento efectivo del portapapeles depende de Android, del fabricante, de la configuración del dispositivo y de posibles funciones de sincronización entre dispositivos.
+
+Otras aplicaciones o componentes del sistema podrían acceder al contenido del portapapeles antes de que sea eliminado, conforme a sus permisos y al comportamiento del sistema operativo.
+
+La persona usuaria debe utilizar las funciones de copia con precaución y evitar copiar información sensible cuando no sea necesario.
+
+12. Copias de seguridad, importación y exportación
+
+SimplyPassManager permite realizar operaciones como:
+
+crear copias cifradas;
+exportar la bóveda;
+restaurar una copia;
+importar datos compatibles;
+importar bases de datos KeePass compatibles;
+exportar datos en formatos que la aplicación identifique de forma clara;
+guardar archivos mediante el selector de documentos de Android.
+
+Cuando la persona usuaria exporta o guarda un archivo, decide su ubicación y es responsable de protegerlo.
+
+Algunas exportaciones pueden ofrecer menor protección que la bóveda cifrada. Cuando una exportación pueda contener información legible o menos protegida, SimplyPassManager debe advertir del riesgo antes de continuar.
+
+El desarrollador no recibe los archivos exportados o importados. Los archivos pueden, sin embargo, quedar accesibles para el proveedor de almacenamiento, la aplicación seleccionada para compartirlos o cualquier persona con acceso a la ubicación elegida.
+
+13. Sincronización opcional con Google Drive
+
+La conexión con Google Drive es opcional y solo se inicia cuando la persona usuaria la configura.
+
+SimplyPassManager utiliza la autorización de Google para acceder al espacio necesario para gestionar la copia o sincronización solicitada por la persona usuaria.
+
+La aplicación puede procesar:
+
+información técnica de autenticación;
+tokens de autorización;
+identificadores técnicos de archivos;
+metadatos necesarios para localizar y actualizar la copia;
+el archivo cifrado de la bóveda;
+estado, fecha y resultado de la sincronización.
+
+El desarrollador no recibe la contraseña de la cuenta de Google.
+
+SimplyPassManager utiliza el acceso concedido para crear, localizar, descargar, actualizar o eliminar la copia correspondiente a la funcionalidad de sincronización. No utiliza los datos de Google Drive para publicidad, elaboración de perfiles ni venta de información.
+
+Los archivos almacenados en Google Drive están sujetos al tratamiento y a las condiciones de Google. Google informa de que los archivos subidos a Drive se almacenan en sus centros de datos y se cifran durante la transmisión y en reposo.
+
+La persona usuaria puede desconectar Google Drive desde SimplyPassManager y puede gestionar o revocar las autorizaciones desde su Cuenta de Google.
+
+Más información:
+
+Política de privacidad de Google
+Cómo protege Google Drive la privacidad y el control de los datos
+
+El uso de las API de Google se limita a proporcionar las funciones visibles solicitadas por la persona usuaria. Google exige explicar de forma transparente qué datos se solicitan, por qué se solicitan y cómo se utilizan.
+
+14. Sincronización opcional con Microsoft OneDrive
+
+La conexión con Microsoft OneDrive es opcional y solo se inicia cuando la persona usuaria la configura.
+
+SimplyPassManager utiliza los mecanismos de autenticación y autorización de Microsoft para acceder al almacenamiento necesario a través de Microsoft Graph.
+
+La aplicación puede procesar:
+
+información técnica de autenticación;
+identificadores básicos de la cuenta necesarios para la sesión;
+tokens de autorización;
+identificadores y metadatos técnicos de archivos;
+el archivo cifrado de la bóveda;
+estado, fecha y resultado de la sincronización.
+
+El desarrollador no recibe la contraseña de la cuenta Microsoft.
+
+Los tokens necesarios para mantener la sesión o solicitar acceso al archivo se gestionan mediante las bibliotecas y mecanismos de autenticación de Microsoft utilizados por la aplicación.
+
+SimplyPassManager utiliza el acceso concedido para crear, localizar, descargar, actualizar o eliminar la copia vinculada a la funcionalidad de sincronización. No utiliza los datos de OneDrive para publicidad, elaboración de perfiles ni venta de información.
+
+Los archivos almacenados en OneDrive están sujetos a las condiciones y políticas de Microsoft. Microsoft indica que OneDrive se adhiere a su declaración de privacidad y aplica las características de privacidad y seguridad correspondientes a sus servicios.
+
+La persona usuaria puede desconectar OneDrive desde SimplyPassManager y puede gestionar o revocar las autorizaciones desde su cuenta Microsoft.
+
+Más información:
+
+Declaración de privacidad de Microsoft
+Privacidad, seguridad y cumplimiento en OneDrive
+15. Comprobación de contraseñas comprometidas
+
+SimplyPassManager puede permitir que la persona usuaria compruebe si una contraseña aparece en conjuntos conocidos de contraseñas expuestas.
+
+Esta función utiliza el servicio Pwned Passwords de Have I Been Pwned.
+
+La aplicación no envía la contraseña completa al servicio.
+
+El proceso consiste en:
+
+calcular en el dispositivo un resumen criptográfico SHA-1 de la contraseña;
+enviar únicamente los cinco primeros caracteres del resumen;
+recibir un conjunto de coincidencias posibles;
+comparar localmente el resto del resumen;
+mostrar el resultado a la persona usuaria.
+
+La auditoría técnica confirma el uso del endpoint por rangos de Pwned Passwords y una longitud de prefijo de cinco caracteres.
+
+1.txt
+
+El servicio externo puede recibir información técnica inherente a una conexión de Internet, como la dirección IP, encabezados de red, fecha y hora de la solicitud. Ese tratamiento corresponde al proveedor del servicio.
+
+Más información:
+
+Política de privacidad de Have I Been Pwned
+16. Notificaciones
+
+SimplyPassManager puede solicitar permiso para mostrar notificaciones relacionadas con funciones de la aplicación, por ejemplo:
+
+estado o fallo de una sincronización;
+operaciones que requieren atención;
+avisos relacionados con cambios de credenciales;
+información operativa relevante.
+
+La persona usuaria puede denegar o revocar este permiso desde los ajustes de Android.
+
+SimplyPassManager no utiliza las notificaciones para publicidad comportamental.
+
+17. Comunicaciones por correo electrónico
+
+Cuando una persona contacta con el desarrollador mediante:
+
+simplypassmanager@outlook.com
+
+pueden tratarse los siguientes datos:
+
+dirección de correo electrónico;
+nombre o alias utilizado;
+asunto;
+contenido del mensaje;
+archivos o capturas adjuntos;
+información técnica facilitada voluntariamente.
+
+La finalidad es responder a la consulta, investigar una incidencia, atender una solicitud de privacidad o mantener la comunicación relacionada con SimplyPassManager.
+
+Los mensajes se conservarán durante el tiempo necesario para gestionar la consulta y, cuando corresponda, acreditar su resolución o cumplir obligaciones legales.
+
+No deben enviarse por correo:
+
+contraseñas;
+secretos TOTP;
+claves privadas;
+códigos de recuperación;
+archivos de bóveda sin protección;
+tokens de autenticación;
+capturas que muestren credenciales reales.
+18. Publicidad, analítica y seguimiento
+
+SimplyPassManager no muestra publicidad.
+
+La versión auditada no contiene referencias a Firebase Analytics, Google Analytics, Firebase Crashlytics ni al identificador publicitario de Android.
+
+1.txt
+
+SimplyPassManager no utiliza los datos de la bóveda para:
+
+publicidad;
+marketing directo;
+venta de información;
+perfiles comerciales;
+seguimiento entre aplicaciones;
+decisiones automatizadas con efectos jurídicos o equivalentes.
+
+Los proveedores externos elegidos por la persona usuaria pueden tratar información técnica conforme a sus propias políticas.
+
+19. Cuentas de usuario
+
+SimplyPassManager no crea ni administra una cuenta propia de usuario.
+
+Las cuentas de Google o Microsoft conectadas para sincronizar la bóveda son cuentas externas administradas por esos proveedores.
+
+Eliminar SimplyPassManager, borrar la bóveda o desconectar la sincronización no elimina automáticamente la cuenta de Google o Microsoft.
+
+La eliminación o revocación de una cuenta externa debe gestionarse mediante las herramientas del proveedor correspondiente.
+
+20. Base jurídica y decisiones de la persona usuaria
+
+El tratamiento local de la información se realiza para proporcionar las funciones que la persona usuaria solicita al instalar y utilizar SimplyPassManager.
+
+Las operaciones opcionales, como:
+
+activar la biometría;
+usar la cámara;
+conectar Google Drive;
+conectar OneDrive;
+comprobar contraseñas comprometidas;
+exportar o compartir archivos;
+copiar información al portapapeles;
+
+se inician por decisión de la persona usuaria y pueden desactivarse, evitarse o revocarse mediante la aplicación, Android o el proveedor correspondiente.
+
+Cuando la persona usuaria contacta por correo, la información facilitada se trata para atender la solicitud y mantener la comunicación necesaria.
+
+21. Comunicación y compartición de datos
+
+El desarrollador no vende ni alquila datos personales.
+
+El contenido de la bóveda no se comparte con el desarrollador.
+
+Pueden intervenir terceros cuando la persona usuaria activa una función que los requiere:
+
+Google, para autenticación y Google Drive;
+Microsoft, para autenticación, Microsoft Graph y OneDrive;
+Have I Been Pwned, para la comprobación opcional mediante prefijos de hashes;
+Android y el fabricante del dispositivo, para funciones del sistema;
+la aplicación o sitio web de destino, cuando la persona usuaria utiliza autorrelleno, passkeys o abre un enlace;
+la aplicación o proveedor elegido para exportar, compartir o guardar un archivo;
+el proveedor de correo, cuando la persona usuaria contacta con soporte;
+Google Play, para distribución, actualizaciones y funciones propias de la tienda.
+
+Cada tercero actúa conforme a sus propias condiciones, políticas y responsabilidades.
+
+22. Transferencias y tratamiento internacional
+
+Google, Microsoft, Have I Been Pwned, GitHub y otros proveedores pueden tratar información técnica o archivos en países distintos al de residencia de la persona usuaria.
+
+La ubicación, las garantías aplicables y los mecanismos de transferencia dependen del proveedor, del tipo de cuenta y de la configuración del servicio.
+
+La persona usuaria debe consultar la política del proveedor correspondiente para conocer los detalles de su tratamiento internacional.
+
+23. Conservación de la información
+Información local
+
+La bóveda y las preferencias permanecen en el dispositivo mientras la aplicación las conserve y la persona usuaria no:
+
+elimine entradas;
+restablezca o borre la bóveda;
+elimine los datos de la aplicación;
+desinstale la aplicación;
+utilice una función de eliminación disponible.
+Copias externas
+
+Las copias de Google Drive o OneDrive permanecen en la cuenta externa hasta que sean eliminadas mediante SimplyPassManager, por la persona usuaria o por el proveedor correspondiente.
+
+Desinstalar SimplyPassManager no elimina necesariamente las copias remotas.
+
+Datos de soporte
+
+Los mensajes enviados al correo de soporte se conservarán durante el tiempo necesario para responder, investigar la incidencia y atender posibles obligaciones legales.
+
+24. Eliminación y control de los datos
+
+La persona usuaria mantiene el control sobre la bóveda y puede, según las funciones disponibles:
+
+eliminar entradas;
+eliminar passkeys almacenadas;
+modificar o eliminar configuraciones TOTP;
+borrar o restablecer la bóveda;
+exportar una copia;
+eliminar archivos exportados;
+desconectar Google Drive;
+desconectar OneDrive;
+revocar el acceso desde Google o Microsoft;
+borrar copias remotas;
+eliminar los datos de la aplicación desde Android;
+desinstalar SimplyPassManager.
+
+La desinstalación puede eliminar la información local, pero no elimina automáticamente:
+
+copias remotas;
+archivos exportados;
+datos enviados a otras aplicaciones;
+registros conservados por servicios externos;
+cuentas de Google o Microsoft;
+passkeys registradas en el servicio de destino.
+
+La persona usuaria debe revisar y eliminar esos elementos en cada proveedor cuando sea necesario.
+
+25. Seguridad
+
+SimplyPassManager aplica medidas técnicas destinadas a proteger la información, entre ellas:
+
+cifrado de la bóveda;
+derivación de claves;
+cifrado autenticado;
+bloqueo mediante contraseña maestra;
+integración opcional con autenticación biométrica;
+control de acceso mediante Android;
+copias cifradas;
+limpieza programada del portapapeles;
+uso de conexiones cifradas con servicios externos.
+
+Ningún sistema puede garantizar seguridad absoluta. La protección depende también de:
+
+la fortaleza de la contraseña maestra;
+la seguridad del dispositivo;
+las actualizaciones de Android;
+el método de bloqueo del dispositivo;
+las aplicaciones instaladas;
+las cuentas externas;
+las copias disponibles;
+la actuación de la persona usuaria.
+
+La persona usuaria debe conservar métodos de recuperación independientes para sus cuentas importantes.
+
+26. Menores de edad
+
+SimplyPassManager no está diseñado específicamente para menores.
+
+La aplicación no tiene como finalidad recopilar datos de menores ni ofrecer publicidad dirigida.
+
+Cuando la legislación aplicable exija autorización de padres, madres o tutores, el uso por una persona menor deberá realizarse con dicha autorización y supervisión.
+
+27. Derechos de protección de datos
+
+Cuando el desarrollador trate datos personales que permitan identificar a una persona, esta puede ejercer, cuando corresponda, los derechos reconocidos por la legislación aplicable:
+
+acceso;
+rectificación;
+supresión;
+oposición;
+limitación del tratamiento;
+portabilidad;
+derecho a no ser objeto de decisiones exclusivamente automatizadas que produzcan efectos jurídicos o similares.
+
+La Agencia Española de Protección de Datos explica estos derechos y las condiciones generales para ejercerlos.
+
+Las solicitudes pueden enviarse a:
+
+simplypassmanager@outlook.com
+
+La solicitud debe indicar claramente:
+
+el derecho que desea ejercerse;
+la información o comunicación afectada;
+los datos necesarios para comprobar razonablemente la identidad de la persona solicitante.
+
+Dado que el desarrollador no tiene acceso a la bóveda ni administra cuentas propias de SimplyPassManager, puede no disponer de datos que permitan ejecutar desde sus sistemas una solicitud relativa al contenido local o a una cuenta externa.
+
+La persona usuaria también puede presentar una reclamación ante la autoridad de control correspondiente. En España:
+
+https://www.aepd.es/
+
+28. Cambios en esta política
+
+Esta Política de privacidad puede actualizarse para reflejar:
+
+cambios en SimplyPassManager;
+nuevas funciones;
+modificaciones en los servicios externos;
+cambios legales o regulatorios;
+mejoras de seguridad;
+aclaraciones sobre el tratamiento de datos.
+
+La fecha de la última actualización se mostrará al principio del documento.
+
+Cuando un cambio afecte de forma significativa al tratamiento de información, podrá comunicarse mediante la aplicación, el sitio web, la ficha de Google Play o cualquier otro medio adecuado.
+
+29. Contacto
+
+Para consultas sobre esta Política de privacidad, SimplyPassManager o el tratamiento de información:
+
+Responsable: Manuel Portela Jelusich
+ Correo electrónico: simplypassmanager@outlook.com
+ Sitio web: Información legal y de privacidad de SimplyPassManager
