@@ -1,14 +1,15 @@
 ---
 title: SimplyPassManager Terms of Service
 lang: en
+translation_key: terms-of-service
 permalink: /en/terms-of-service/
 ---
+
+{% include language-switcher.html %}
 
 # SimplyPassManager Terms of Service
 
 **Last updated:** November 29, 2026
-
-[Leer estos términos en español](https://mportelj.github.io/simplypassmanager-legal/terms-of-service/)
 
 ## 1. Identification of the Developer
 
