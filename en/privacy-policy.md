@@ -669,4 +669,4 @@ For questions about this Privacy Policy, SimplyPassManager, or the processing of
 
 **Data Controller:** Manuel Portela Jelusich  
 **Email:** [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)  
-**Website:** [SimplyPassManager legal and privacy information](https://mportelj.github.io/simplypassmanager-legal/)
+**Website:** [SimplyPassManager legal and privacy information](https://mportelj.github.io/simplypassmanager-legal/en)
