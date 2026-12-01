@@ -6,4 +6,4 @@ Esta página contendrá la política de privacidad de SimplyPassManager antes de
 
 ## Contacto
 
-Correo electrónico: [añadir correo de contacto]
+Correo electrónico: [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)
