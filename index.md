@@ -32,10 +32,6 @@ También explican las responsabilidades de la persona usuaria, el funcionamiento
 
 [Consultar los Términos de servicio](https://mportelj.github.io/simplypassmanager-legal/terms-of-service)
 
-## Idioma
-
-[View this legal information in English](https://mportelj.github.io/simplypassmanager-legal/en/)
-
 ## Contacto
 
 Para consultas sobre SimplyPassManager, este sitio web, la Política de privacidad o los Términos de servicio:
