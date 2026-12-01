@@ -33,10 +33,6 @@ They also explain user responsibilities, backups, external services, security co
 
 [Read the Terms of Service](https://mportelj.github.io/simplypassmanager-legal/en/terms-of-service/)
 
-## Language
-
-[Consulte esta información en Español](https://github.com/mportelj/simplypassmanager-legal/blob/main/index.md)
-
 ## Contact
 
 For questions about the Terms of Service:
