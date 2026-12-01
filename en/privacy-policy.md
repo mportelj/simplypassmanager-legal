@@ -1,14 +1,15 @@
 ---
 title: SimplyPassManager Privacy Policy
 lang: en
+translation_key: privacy-policy
 permalink: /en/privacy-policy/
 ---
+
+{% include language-switcher.html %}
 
 # SimplyPassManager Privacy Policy
 
 **Last updated:** November 29, 2026
-
-[Leer esta política en español](https://mportelj.github.io/simplypassmanager-legal/privacy-policy/)
 
 ## 1. Data Controller
 
