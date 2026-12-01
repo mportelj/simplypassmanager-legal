@@ -32,7 +32,7 @@ They also explain user responsibilities, backups, external services, security co
 
 ## Language
 
-[Español](https://mportelj.github.io/simplypassmanager-legal/)
+[Español](https://github.com/mportelj/simplypassmanager-legal/blob/main/index.md))
 
 ## Contact
 
