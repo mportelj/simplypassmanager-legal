@@ -1,8 +1,11 @@
 ---
 title: SimplyPassManager Legal Information
 lang: en
+translation_key: home
 permalink: /en/
 ---
+
+{% include language-switcher.html %}
 
 # SimplyPassManager
 
