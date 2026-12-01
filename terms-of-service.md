@@ -1,3 +1,12 @@
+---
+title: Términos de servicio de SimplyPassManager
+lang: es
+translation_key: terms-of-service
+permalink: /terms-of-service/
+---
+
+{% include language-switcher.html %}
+
 # Términos de servicio de SimplyPassManager
 
 **Última actualización:** 29 de noviembre de 2026
