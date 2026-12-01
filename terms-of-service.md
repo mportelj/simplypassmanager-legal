@@ -273,5 +273,5 @@ Nada de estos términos obliga a una persona consumidora a renunciar a la jurisd
 
 Para consultas sobre estos términos o sobre SimplyPassManager:
 
-- ** [Correo electrónico](mailto:simplypassmanager@outlook.com) **
-- **Sitio web:** https://mportelj.github.io/simplypassmanager-legal/
+- **Correo electrónico:** [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)
+- **Sitio web:** [Información legal y privacidad de SimplyPassManager](https://mportelj.github.io/simplypassmanager-legal/)
