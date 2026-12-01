@@ -542,4 +542,4 @@ For questions about these Terms or SimplyPassManager:
 **Responsible party:** Manuel Portela Jelusich  
 **Developer name:** SimplyPassManager  
 **Email:** [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)  
-**Website:** [SimplyPassManager legal information](https://mportelj.github.io/simplypassmanager-legal/)
+**Website:** [SimplyPassManager legal information](https://mportelj.github.io/simplypassmanager-legal/en)
