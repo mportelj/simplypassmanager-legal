@@ -1,7 +1,15 @@
+---
+title: Política de privacidad de SimplyPassManager
+lang: es
+translation_key: privacy-policy
+permalink: /privacy-policy/
+---
+
+{% include language-switcher.html %}
+
 # Política de privacidad de SimplyPassManager
 
 **Última actualización:** 29 de noviembre de 2026
-
 ## 1. Responsable
 
 SimplyPassManager es una aplicación desarrollada y distribuida por:
