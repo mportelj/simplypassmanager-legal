@@ -1,0 +1,39 @@
+{% assign page_translations =
+    site.data.translations[page.translation_key] %}
+
+{% if page_translations %}
+  <nav aria-label="Language">
+    <strong>
+      {% if page.lang == "es" %}
+        Idioma:
+      {% else %}
+        Language:
+      {% endif %}
+    </strong>
+
+    {% for language in site.data.languages %}
+      {% assign translated_url =
+          page_translations[language.code] %}
+
+      {% if translated_url %}
+        {% if language.code == page.lang %}
+          <span aria-current="page">
+            {{ language.name }}
+          </span>
+        {% else %}
+          <a href="{{ translated_url | relative_url }}"
+             lang="{{ language.code }}"
+             hreflang="{{ language.code }}">
+            {{ language.name }}
+          </a>
+        {% endif %}
+
+        {% unless forloop.last %}
+          <span aria-hidden="true"> · </span>
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+  </nav>
+
+  <hr>
+{% endif %}
