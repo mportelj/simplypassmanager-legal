@@ -220,7 +220,7 @@ Ninguna disposición de estos términos concede autorización para utilizar marc
 
 ## 17. Privacidad
 
-El tratamiento de la información relacionado con SimplyPassManager se describe en la [Política de privacidad]([https://mportelj.github.io/simplypassmanager-legal/privacy-policy/])(https://github.com/mportelj/simplypassmanager-legal/blob/main/privacy-policy.md)).
+El tratamiento de la información relacionado con SimplyPassManager se describe en la [Política de privacidad](https://github.com/mportelj/simplypassmanager-legal/blob/main/privacy-policy.md).
 
 La Política de privacidad forma parte de la información legal aplicable al uso de la aplicación.
 
