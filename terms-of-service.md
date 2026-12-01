@@ -1,15 +1,15 @@
 # Términos de servicio de SimplyPassManager
 
-**Última actualización:** [FECHA DE PUBLICACIÓN]
+**Última actualización:** 29 de noviembre de 2026
 
 ## 1. Identificación del responsable
 
 SimplyPassManager es una aplicación desarrollada y distribuida por:
 
-- **Responsable:** [NOMBRE LEGAL COMPLETO]
+- **Responsable:** Manuel Portela Jelusich
 - **Nombre del desarrollador:** SimplyPassManager
 - **País:** España
-- **Correo electrónico de contacto:** [CORREO DE SOPORTE]
+- [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)
 
 En adelante, el responsable podrá denominarse «el desarrollador».
 
@@ -220,9 +220,7 @@ Ninguna disposición de estos términos concede autorización para utilizar marc
 
 ## 17. Privacidad
 
-El tratamiento de información relacionado con SimplyPassManager se describe en la Política de privacidad, disponible en:
-
-privacy-policy
+El tratamiento de la información relacionado con SimplyPassManager se describe en la [Política de privacidad](https://mportelj.github.io/simplypassmanager-legal/privacy-policy/).
 
 La Política de privacidad forma parte de la información legal aplicable al uso de la aplicación.
 
@@ -266,5 +264,5 @@ Nada de estos términos obliga a una persona consumidora a renunciar a la jurisd
 
 Para consultas sobre estos términos o sobre SimplyPassManager:
 
-- **Correo electrónico:** [CORREO DE SOPORTE]
+- ** [Correo electrónico](mailto:simplypassmanager@outlook.com) **
 - **Sitio web:** https://mportelj.github.io/simplypassmanager-legal/
