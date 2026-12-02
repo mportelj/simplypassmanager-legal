@@ -1,4 +1,4 @@
-home:
+﻿home:
   es: /
   en: /en/
 
@@ -9,3 +9,39 @@ privacy-policy:
 terms-of-service:
   es: /terms-of-service/
   en: /en/terms-of-service/
+
+manual:
+  es: /manual/
+  en: /en/manual/
+
+manual-getting-started:
+  es: /manual/primeros-pasos/
+  en: /en/manual/getting-started/
+
+manual-vault-security:
+  es: /manual/boveda-y-seguridad/
+  en: /en/manual/vault-and-security/
+
+manual-entries:
+  es: /manual/entradas/
+  en: /en/manual/entries/
+
+manual-autofill:
+  es: /manual/autorrelleno/
+  en: /en/manual/autofill/
+
+manual-passkeys:
+  es: /manual/passkeys/
+  en: /en/manual/passkeys/
+
+manual-totp:
+  es: /manual/totp/
+  en: /en/manual/totp/
+
+manual-backup-restore:
+  es: /manual/copias-y-restauracion/
+  en: /en/manual/backup-and-restore/
+
+manual-troubleshooting:
+  es: /manual/solucion-de-problemas/
+  en: /en/manual/troubleshooting/
