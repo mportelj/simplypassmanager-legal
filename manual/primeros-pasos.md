@@ -30,7 +30,7 @@ Durante la configuración inicial:
 
 El idioma puede modificarse posteriormente desde **Ajustes**.
 
-![Aviso de seguridad antes de crear la bóveda]({{ "/assets/manual/es/antes-de-crear-boveda.webp" | relative_url }})
+![Aviso de seguridad antes de crear la bóveda]({{ "/assets/manual/es/antes-de-crear-boveda.webp" | relative_url }}){: width="320" }
 
 ## 3. Crear una bóveda
 
