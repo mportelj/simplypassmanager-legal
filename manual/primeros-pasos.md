@@ -21,12 +21,7 @@ La bóveda local es la copia de trabajo guardada en el almacenamiento privado de
 
 ## 2. Seleccionar el idioma
 
-<img
-  src="{{ '/assets/manual/es/antes-de-crear-boveda.webp' | relative_url }}"
-  alt="Aviso de seguridad antes de crear la bóveda"
-  style="float: right; width: 220px; max-width: 42%; height: auto; margin: 0 0 18px 24px;"
->
-
+<img src="{{ '/assets/manual/es/antes-de-crear-boveda.webp' | relative_url }}" alt="Aviso de seguridad antes de crear la bóveda" width="200" align="right" style="max-width: 40%; height: auto; margin: 0 0 18px 24px;">
 Durante la configuración inicial:
 
 1. Selecciona el idioma.
