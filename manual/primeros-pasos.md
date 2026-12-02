@@ -20,8 +20,14 @@ La bóveda local es la copia de trabajo guardada en el almacenamiento privado de
 > **Importante:** Android elimina los datos privados de una aplicación cuando se desinstala. Conserva una copia cifrada actualizada antes de desinstalar SimplyPassManager, borrar sus datos o cambiar de dispositivo.
 
 ## 2. Seleccionar el idioma
+{% include manual-image.html
+   src="/assets/manual/es/antes-de-crear-boveda.webp"
+   alt="Aviso de seguridad antes de crear la bóveda"
+   width="180"
+   position="right"
+   margin="24px"
+%}
 
-<img src="{{ '/assets/manual/es/antes-de-crear-boveda.webp' | relative_url }}" alt="Aviso de seguridad antes de crear la bóveda" width="200" align="right" style="max-width: 40%; height: auto; margin: 0 0 18px 24px;">
 Durante la configuración inicial:
 
 1. Selecciona el idioma.
@@ -136,8 +142,13 @@ Si la opción no permanece activada después del reinicio:
 - informa del problema mediante **Ayuda y comentarios** de Edge.
 
 ## 10. Crear la primera entrada
-
-![Pantalla principal de la bóveda de SimplyPassManager]({{ "/assets/manual/es/pantalla-principal.webp" | relative_url }})
+{% include manual-image.html
+   src="/assets/manual/es/pantalla-principal.webp"
+   alt="Pantalla principal de la bóveda de SimplyPassManager"
+   width="180"
+   position="right"
+   margin="24px"
+%}
 
 En la pantalla principal:
 

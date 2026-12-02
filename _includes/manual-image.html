@@ -1,0 +1,42 @@
+{% assign image_width = include.width | default: "320" %}
+{% assign image_position = include.position | default: "center" %}
+{% assign image_margin = include.margin | default: "16px" %}
+
+{% if image_position == "right" %}
+  {% assign image_style =
+    "float: right; height: auto; max-width: 45%; margin: 0 0 " |
+    append: image_margin |
+    append: " " |
+    append: image_margin |
+    append: ";"
+  %}
+{% elsif image_position == "left" %}
+  {% assign image_style =
+    "float: left; height: auto; max-width: 45%; margin: 0 " |
+    append: image_margin |
+    append: " " |
+    append: image_margin |
+    append: " 0;"
+  %}
+{% else %}
+  {% assign image_style =
+    "display: block; height: auto; max-width: 100%; margin: " |
+    append: image_margin |
+    append: " auto;"
+  %}
+{% endif %}
+
+<figure style="margin: 0;">
+  <img
+    src="{{ include.src | relative_url }}"
+    alt="{{ include.alt | escape }}"
+    width="{{ image_width }}"
+    loading="lazy"
+    style="{{ image_style }}"
+  >
+  {% if include.caption %}
+    <figcaption style="font-size: 0.9em; color: #666; text-align: {{ image_position }};">
+      {{ include.caption }}
+    </figcaption>
+  {% endif %}
+</figure>
