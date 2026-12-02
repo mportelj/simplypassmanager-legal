@@ -1,4 +1,4 @@
----
+﻿---
 title: Entries and Passwords
 lang: en
 translation_key: manual-entries
@@ -12,6 +12,8 @@ permalink: /en/manual/entries/
 An entry brings together the information required to access an account or service.
 
 ## Create and edit an entry
+
+![Creating and editing an entry in SimplyPassManager]({{ "/assets/manual/es/editar-entrada.webp" | relative_url }})
 
 1. Tap **+** on the main screen.
 2. Add a recognizable title, username or email address, and password or PIN.
@@ -29,6 +31,8 @@ Use a different password for every account. The generator creates long, random p
 Categories organize the vault. Favorites provide quick access to frequently used entries. Neither option changes encryption or grants additional access.
 
 ## Associated domains and applications
+
+![One entry linked to multiple domains and applications]({{ "/assets/manual/en/domains-and-applications.webp" | relative_url }})
 
 An entry can be linked to several legitimate domains and to the service's official Android application. Always review the complete domain and application name before accepting an association.
 

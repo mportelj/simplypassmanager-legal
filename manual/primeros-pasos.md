@@ -1,4 +1,4 @@
-﻿---
+---
 title: Primeros pasos con SimplyPassManager
 lang: es
 translation_key: manual-getting-started
@@ -29,6 +29,8 @@ Durante la configuración inicial:
 4. Pulsa **He entendido. Continuar**.
 
 El idioma puede modificarse posteriormente desde **Ajustes**.
+
+![Aviso de seguridad antes de crear la bóveda]({{ "/assets/manual/es/antes-de-crear-boveda.webp" | relative_url }})
 
 ## 3. Crear una bóveda
 
@@ -72,6 +74,8 @@ Después de crear la bóveda y añadir los primeros datos:
 La existencia de una copia no garantiza por sí sola que puedas restaurarla. Debes conservar también la contraseña correcta y el acceso al lugar donde está guardada.
 
 ## 6. Configurar el proveedor de credenciales
+
+![Métodos de autenticación compatibles con SimplyPassManager]({{ "/assets/manual/es/metodos-autenticacion.webp" | relative_url }})
 
 El proveedor de credenciales permite que Android muestre contraseñas y passkeys guardadas en SimplyPassManager cuando una aplicación o sitio compatible solicita iniciar sesión.
 
@@ -132,6 +136,8 @@ Si la opción no permanece activada después del reinicio:
 - informa del problema mediante **Ayuda y comentarios** de Edge.
 
 ## 10. Crear la primera entrada
+
+![Pantalla principal de la bóveda de SimplyPassManager]({{ "/assets/manual/es/pantalla-principal.webp" | relative_url }})
 
 En la pantalla principal:
 

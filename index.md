@@ -22,7 +22,7 @@ La Política de privacidad explica cómo SimplyPassManager accede, utiliza, alma
 
 También describe las funciones opcionales que utilizan servicios externos, como Google Drive, Microsoft OneDrive y Have I Been Pwned.
 
-[Consultar la Política de privacidad](https://mportelj.github.io/simplypassmanager-legal/privacy-policy)
+[Consultar la Política de privacidad]({{ "/privacy-policy/" | relative_url }})
 
 ### Términos de servicio
 
@@ -30,13 +30,19 @@ Los Términos de servicio regulan la instalación y el uso de SimplyPassManager.
 
 También explican las responsabilidades de la persona usuaria, el funcionamiento de las copias de seguridad, la intervención de servicios externos, las precauciones de seguridad y las limitaciones aplicables.
 
-[Consultar los Términos de servicio](https://mportelj.github.io/simplypassmanager-legal/terms-of-service)
+[Consultar los Términos de servicio]({{ "/terms-of-service/" | relative_url }})
+
+### Manual de usuario
+
+El manual explica paso a paso la configuración y el uso de SimplyPassManager, incluidas la bóveda, las entradas, el autorrelleno, las passkeys, los códigos TOTP, las copias y la restauración.
+
+[Consultar el manual de usuario]({{ "/manual/" | relative_url }})
 
 ## Contacto
 
 Para consultas sobre SimplyPassManager, este sitio web, la Política de privacidad o los Términos de servicio:
 
-**Correo electrónico:** [simplypassmanager@outlook.com](mailtouperación;
+**Correo electrónico:** [simplypassmanager@outlook.com](mailto:simplypassmanager@outlook.com)
 - claves privadas;
 - tokens de autenticación;
 - archivos de bóveda sin protección;

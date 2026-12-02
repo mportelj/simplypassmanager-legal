@@ -1,4 +1,4 @@
-﻿---
+---
 title: Getting Started with SimplyPassManager
 lang: en
 translation_key: manual-getting-started
@@ -72,6 +72,8 @@ After creating the vault and adding your first information:
 The existence of a backup does not by itself guarantee that it can be restored. You must also retain the correct password and access to its storage location.
 
 ## 6. Configure the credential provider
+
+![Authentication methods supported by SimplyPassManager]({{ "/assets/manual/en/authentication-methods.webp" | relative_url }})
 
 The credential provider allows Android to display passwords and passkeys stored in SimplyPassManager when a compatible application or website requests sign-in.
 

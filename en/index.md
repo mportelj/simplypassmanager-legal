@@ -23,7 +23,7 @@ The Privacy Policy explains how SimplyPassManager accesses, uses, stores, and pr
 
 It also describes optional features involving external services, including Google Drive, Microsoft OneDrive, and Have I Been Pwned.
 
-[Read the Privacy Policy](https://mportelj.github.io/simplypassmanager-legal/en/privacy-policy/)
+[Read the Privacy Policy]({{ "/en/privacy-policy/" | relative_url }})
 
 ### Terms of Service
 
@@ -31,7 +31,13 @@ The Terms of Service govern the installation and use of SimplyPassManager.
 
 They also explain user responsibilities, backups, external services, security considerations, and applicable limitations.
 
-[Read the Terms of Service](https://mportelj.github.io/simplypassmanager-legal/en/terms-of-service/)
+[Read the Terms of Service]({{ "/en/terms-of-service/" | relative_url }})
+
+### User Manual
+
+The manual explains how to set up and use SimplyPassManager, including the vault, entries, autofill, passkeys, TOTP codes, backup, and restore.
+
+[View the User Manual]({{ "/en/manual/" | relative_url }})
 
 ## Contact
 

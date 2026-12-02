@@ -13,6 +13,12 @@ Una entrada reúne la información necesaria para acceder a una cuenta o servici
 
 ## Crear y editar una entrada
 
+![Detalles de una entrada en SimplyPassManager]({{ "/assets/manual/es/detalles-entrada.webp" | relative_url }})
+
+![Edición de una entrada en SimplyPassManager]({{ "/assets/manual/es/editar-entrada.webp" | relative_url }})
+
+![Creación y edición de una entrada en SimplyPassManager]({{ "/assets/manual/es/editar-entrada.webp" | relative_url }})
+
 1. Pulsa **+** en la pantalla principal.
 2. Añade un título reconocible, el usuario o correo y la contraseña o PIN.
 3. Incorpora el sitio web, categoría y datos opcionales.
@@ -29,6 +35,8 @@ Utiliza una contraseña distinta para cada cuenta. El generador permite crear co
 Las categorías ayudan a organizar la bóveda. Los favoritos facilitan el acceso a las entradas más utilizadas. Ninguna de estas opciones cambia el cifrado ni concede acceso adicional.
 
 ## Dominios y aplicaciones asociadas
+
+![Una entrada asociada a varios dominios y aplicaciones]({{ "/assets/manual/es/dominios-y-aplicaciones.webp" | relative_url }})
 
 Una entrada puede vincularse con varios dominios legítimos y con la aplicación Android oficial del servicio. Revisa siempre el dominio completo y el nombre de la aplicación antes de aceptar una asociación.
 
