@@ -1,4 +1,4 @@
----
+﻿---
 title: Autofill
 lang: en
 translation_key: manual-autofill
@@ -13,7 +13,7 @@ SimplyPassManager can complete sign-in forms in compatible applications and brow
 
 ## Android autofill provider
 
-1. Open **Settings > Autofill**.
+1. Open **Settings > Autofill provider**.
 2. Tap **Configure autofill**.
 3. Select SimplyPassManager as the Android provider.
 4. Return to SPM.
@@ -26,7 +26,7 @@ Chrome requires **Autofill using another service** to be selected. SPM checks Ch
 
 ## Microsoft Edge
 
-Edge may require additional setup. From **Settings > Autofill**, tap **Configure Edge** and read the notice before continuing. Some versions may show a dialog that incorrectly refers to Chrome or may not retain the selection. That behavior belongs to Edge.
+Edge may require additional setup. From **Settings > Autofill provider**, tap **Configure Edge** and read the notice before continuing. Some versions may show a dialog that incorrectly refers to Chrome or may not retain the selection. That behavior belongs to Edge.
 
 ## Use a credential
 

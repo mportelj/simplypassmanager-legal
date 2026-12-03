@@ -1,4 +1,4 @@
----
+﻿---
 title: Primeros pasos con SimplyPassManager
 lang: es
 translation_key: manual-getting-started
@@ -127,7 +127,7 @@ Cuando Chrome ya esté configurado de esa forma, SimplyPassManager no mostrará 
 
 Microsoft Edge puede requerir una configuración adicional.
 
-Desde **Ajustes > Autorrelleno**, pulsa **Configurar Edge**. SimplyPassManager mostrará una explicación antes de abrir el navegador.
+Desde **Ajustes > Proveedor de autorrelleno**, pulsa **Configurar Edge**. SimplyPassManager mostrará una explicación antes de abrir el navegador.
 
 Selecciona en Edge:
 

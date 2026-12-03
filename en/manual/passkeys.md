@@ -1,4 +1,4 @@
----
+﻿---
 title: Passkeys
 lang: en
 translation_key: manual-passkeys
@@ -13,7 +13,7 @@ A passkey is a cryptographic credential linked to a compatible service.
 
 ## Initial setup
 
-Enable SimplyPassManager as an Android credential provider from **Settings > Passkeys**.
+Enable SimplyPassManager as an Android credential provider from **Settings > Credential provider**.
 
 ## Create a passkey
 

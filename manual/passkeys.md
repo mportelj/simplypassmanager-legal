@@ -1,4 +1,4 @@
----
+﻿---
 title: Passkeys
 lang: es
 translation_key: manual-passkeys
@@ -13,7 +13,7 @@ Una passkey es una credencial criptográfica vinculada a un servicio compatible.
 
 ## Configuración previa
 
-Activa SimplyPassManager como proveedor de credenciales de Android desde **Ajustes > Passkeys**.
+Activa SimplyPassManager como proveedor de credenciales de Android desde **Ajustes > Proveedor de credenciales**.
 
 ## Crear una passkey
 

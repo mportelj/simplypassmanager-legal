@@ -1,4 +1,4 @@
----
+﻿---
 title: Autorrelleno
 lang: es
 translation_key: manual-autofill
@@ -13,7 +13,7 @@ SimplyPassManager puede completar formularios de acceso en aplicaciones y navega
 
 ## Proveedor de autorrelleno de Android
 
-1. Abre **Ajustes > Autorrelleno**.
+1. Abre **Ajustes > Proveedor de autorrelleno**.
 2. Pulsa **Configurar autorrelleno**.
 3. Selecciona SimplyPassManager como proveedor de Android.
 4. Regresa a SPM.
@@ -26,7 +26,7 @@ Chrome requiere seleccionar **Autocompletar utilizando otro servicio**. SPM cons
 
 ## Microsoft Edge
 
-Edge puede requerir una configuración adicional. Desde **Ajustes > Autorrelleno**, pulsa **Configurar Edge** y lee el aviso antes de continuar. Algunas versiones pueden mostrar un diálogo que menciona incorrectamente a Chrome o no conservar la selección. Ese comportamiento pertenece a Edge.
+Edge puede requerir una configuración adicional. Desde **Ajustes > Proveedor de autorrelleno**, pulsa **Configurar Edge** y lee el aviso antes de continuar. Algunas versiones pueden mostrar un diálogo que menciona incorrectamente a Chrome o no conservar la selección. Ese comportamiento pertenece a Edge.
 
 ## Usar una credencial
 

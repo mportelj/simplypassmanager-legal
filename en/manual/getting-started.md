@@ -1,4 +1,4 @@
----
+﻿---
 title: Getting Started with SimplyPassManager
 lang: en
 translation_key: manual-getting-started
@@ -119,7 +119,7 @@ When Chrome is already configured this way, SimplyPassManager does not display t
 
 Microsoft Edge may require additional setup.
 
-From **Settings > Autofill**, tap **Configure Edge**. SimplyPassManager displays an explanation before opening the browser.
+From **Settings > Autofill provider**, tap **Configure Edge**. SimplyPassManager displays an explanation before opening the browser.
 
 In Edge, select:
 
