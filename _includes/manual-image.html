@@ -1,41 +1,32 @@
-{% assign image_width = include.width | default: "320" %}
+{% assign image_width = include.width | default: "320px" %}
+{% assign image_max_width = include.max_width | default: "100%" %}
+{% assign image_height = include.height | default: "auto" %}
 {% assign image_position = include.position | default: "center" %}
 {% assign image_margin = include.margin | default: "16px" %}
 
+{% capture figure_style %}
+width: {{ image_width }};
+max-width: {{ image_max_width }};
 {% if image_position == "right" %}
-  {% assign image_style =
-    "float: right; height: auto; max-width: 45%; margin: 0 0 " |
-    append: image_margin |
-    append: " " |
-    append: image_margin |
-    append: ";"
-  %}
+float: right;
+margin: 0 0 {{ image_margin }} {{ image_margin }};
 {% elsif image_position == "left" %}
-  {% assign image_style =
-    "float: left; height: auto; max-width: 45%; margin: 0 " |
-    append: image_margin |
-    append: " " |
-    append: image_margin |
-    append: " 0;"
-  %}
+float: left;
+margin: 0 {{ image_margin }} {{ image_margin }} 0;
 {% else %}
-  {% assign image_style =
-    "display: block; height: auto; max-width: 100%; margin: " |
-    append: image_margin |
-    append: " auto;"
-  %}
+margin: {{ image_margin }} auto;
 {% endif %}
+{% endcapture %}
 
-<figure style="margin: 0;">
+<figure style="{{ figure_style | strip_newlines }}">
   <img
     src="{{ include.src | relative_url }}"
     alt="{{ include.alt | escape }}"
-    width="{{ image_width }}"
     loading="lazy"
-    style="{{ image_style }}"
+    style="display: block; width: 100%; max-width: 100%; height: {{ image_height }};"
   >
   {% if include.caption %}
-    <figcaption style="font-size: 0.9em; color: #666; text-align: {{ image_position }};">
+    <figcaption style="font-size: 0.9em; color: #666;">
       {{ include.caption }}
     </figcaption>
   {% endif %}
