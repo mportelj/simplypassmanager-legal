@@ -145,7 +145,7 @@ Si la opción no permanece activada después del reinicio:
 {% include manual-image.html
    src="/assets/manual/es/pantalla-principal.webp"
    alt="Pantalla principal de la bóveda de SimplyPassManager"
-   width="180"
+   width="240"
    position="right"
    margin="24px"
 %}
