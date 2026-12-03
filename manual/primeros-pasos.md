@@ -83,28 +83,28 @@ La existencia de una copia no garantiza por sí sola que puedas restaurarla. Deb
 
 ![Métodos de autenticación compatibles con SimplyPassManager]({{ "/assets/manual/es/metodos-autenticacion.webp" | relative_url }})
 
-El proveedor de credenciales permite que Android muestre contraseñas y passkeys guardadas en SimplyPassManager cuando una aplicación o sitio compatible solicita iniciar sesión.
+El proveedor de credenciales responde a solicitudes de inicio de sesión realizadas expresamente por aplicaciones compatibles y permite ofrecer contraseñas y passkeys guardadas en SimplyPassManager.
 
 Para configurarlo:
 
 1. Abre **Ajustes** en SimplyPassManager.
-2. Entra en **Passkeys**.
-3. Pulsa **Configurar proveedor de credenciales**.
-4. Activa SimplyPassManager en la pantalla de Android.
+2. Entra en **Proveedor de credenciales**.
+3. Pulsa **Configurar o cambiar proveedor**.
+4. Activa "SimplyPassManager Autorrelleno".
 5. Regresa a la aplicación.
 
 Activar este proveedor no entrega toda la bóveda a Android ni a otras aplicaciones. SimplyPassManager ofrece la credencial aplicable cuando se produce una solicitud compatible y autorizas su uso.
 
 ## 7. Configurar el proveedor de autorrelleno
 
-El proveedor de autorrelleno permite completar formularios tradicionales de usuario y contraseña.
+El proveedor de autorrelleno reconoce y completa campos de formularios, como usuario y contraseña y determinados campos TOTP.
 
 Para configurarlo:
 
 1. Abre **Ajustes**.
-2. Entra en **Autorrelleno**.
+2. Entra en **Proveedor de autorrelleno**.
 3. Pulsa **Configurar autorrelleno**.
-4. Selecciona SimplyPassManager como proveedor de Android.
+4. Selecciona "SimplyPassManager autorrelleno" como proveedor de Android.
 5. Regresa a la aplicación.
 
 El proveedor de credenciales y el proveedor de autorrelleno resuelven flujos diferentes. Para obtener la mayor compatibilidad, configura ambos.
@@ -167,7 +167,7 @@ Puedes añadir posteriormente:
 - passkeys;
 - PIN;
 - notas;
-- campos personalizados;
+- campo personalizado;
 - dominios adicionales;
 - aplicaciones Android vinculadas.
 
