@@ -23,7 +23,7 @@ La bóveda local es la copia de trabajo guardada en el almacenamiento privado de
 {% include manual-image.html
    src="/assets/manual/es/antes-de-crear-boveda.webp"
    alt="Aviso de seguridad antes de crear la bóveda"
-   width="180"
+   width="240px"
    position="right"
    margin="24px"
 %}
