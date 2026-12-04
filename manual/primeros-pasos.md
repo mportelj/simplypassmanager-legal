@@ -51,7 +51,7 @@ También puedes recuperar una bóveda existente mediante una copia compatible de
 
 ## 4. Proteger la contraseña maestra
 
-La contraseña maestra es la llave principal de la bóveda.
+**La contraseña maestra es la llave principal de la bóveda.**
 
 SimplyPassManager:
 
@@ -59,7 +59,7 @@ SimplyPassManager:
 - no puede mostrarla ni reconstruirla;
 - no puede abrir la bóveda si se pierde la información necesaria para descifrarla.
 
-Utiliza una contraseña maestra larga, única y que puedas conservar de forma segura.
+**Utiliza una contraseña maestra larga, única y que puedas conservar de forma segura. ¡NO LA OLVIDES!** 
 
 No confundas:
 
